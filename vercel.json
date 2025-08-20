@@ -1,6 +1,10 @@
 {
   "redirects": [
-    { "source": "http://corporatehumor.lol/:path*", "destination": "https://corporatehumor.lol/:path*", "permanent": true },
-    { "source": "https://www.corporatehumor.lol/:path*", "destination": "https://corporatehumor.lol/:path*", "permanent": true }
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.corporatehumor.lol" }],
+      "destination": "https://corporatehumor.lol/:path*",
+      "permanent": true
+    }
   ]
 }
